@@ -105,3 +105,5 @@ export function hasMoves(board) {
     canMove(board, 'down')
   );
 }
+
+export { isValidShot, createRandomBoard, updateBoard, isGameComplete } from "./battleship.js";

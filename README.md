@@ -157,3 +157,15 @@ Northeastern University
 ## License
 
 ISC
+## Battleship (1.1.0)
+
+A board has `size: 10`, `ships` (each with `id`, `length`, and `cells`), and `shots` (each with `x`, `y`, and boolean `hit`). Coordinates are zero-based: x is column, y is row.
+
+- `createRandomBoard(random = Math.random)` creates five nonoverlapping straight ships. The random function must return a number in [0, 1).
+- `isValidShot(board, x, y)` checks integer coordinates, bounds and previous shots.
+- `updateBoard(board, x, y)` returns a new board and throws RangeError for invalid or repeated shots.
+- `isGameComplete(board)` checks whether all five ships have been hit in every cell. Use only a complete own board, not a redacted opponent board.
+
+The backend must enforce authentication, turn order, game status and opponent data redaction. The library does not enforce those policies. A sunk ship can be derived by checking whether every cell has a matching hit in shots.
+
+Run `npm test` to test both games, including 10,000 seeded random fleets.

@@ -22,3 +22,8 @@ All notable changes to Arcade Core will be documented here.
 - Implemented hasMoves() to detect game over.
 - Added automated tests using Node.js.
 - Added README documentation.
+
+## 1.1.0
+
+- Add four Battleship functions and tests.
+- Remove self dependency.
